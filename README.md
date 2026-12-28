@@ -8,7 +8,7 @@ A self-hosted voice notebook. Find the line that explains a decision, replay it,
 
 [搜索和回听](https://bearea.github.io/Glean/?tour=recording&lang=zh) · [手机竖屏实录](https://bearea.github.io/Glean/?tour=echo&lang=zh&view=phone) · [中文指南](https://github.com/bearea/Glean/blob/main/README.zh-CN.md)
 
-<a href="https://bearea.github.io/Glean/"><img src="https://raw.githubusercontent.com/bearea/Glean/main/docs/assets/sample.png" width="560" alt="Glean finds the word offline at 00:06. Open the interactive sample to hear why the release moved."></a>
+<a href="https://bearea.github.io/Glean/"><img src="https://bearea.github.io/Glean/sample.png" width="560" alt="Glean finds the word offline at 00:06. Open the interactive sample to hear why the release moved."></a>
 
 ## [Feishu Codex Bridge · 飞书桥接](https://github.com/bearea/feishu-codex-bridge)
 
