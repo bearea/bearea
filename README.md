@@ -1,10 +1,12 @@
 # [Glean · 拾臻](https://github.com/bearea/Glean)
 
-A self-hosted voice notebook. Search a transcript, play the exact line you found, and check the original recording behind a note. Try it without an API key.
+A self-hosted voice notebook. Find the line that explains a decision, replay it, then use **Daily Echo** to see what happened next.
 
-把录音、文字和笔记放在一起。[搜「断网」](https://bearea.github.io/Glean/?lang=zh)，点一下 00:06，就能听到当时为什么要推迟发布。
+**[Try it without an API key](https://bearea.github.io/Glean/)** · [Search and replay · 0:20](https://bearea.github.io/Glean/?tour=recording&lang=en) · [Daily Echo · 0:36](https://bearea.github.io/Glean/?tour=echo&lang=en) · [Phone demo](https://bearea.github.io/Glean/?tour=echo&lang=en&view=phone) · [Self-host](https://github.com/bearea/Glean#quick-start)
 
-**[Try a 21-second recording](https://bearea.github.io/Glean/)** · [Watch the app](https://github.com/bearea/Glean/releases/download/v0.1.0/Glean-tour-en.mp4) · [Self-host](https://github.com/bearea/Glean#quick-start) · [中文指南](https://github.com/bearea/Glean/blob/main/README.zh-CN.md)
+[搜「断网」](https://bearea.github.io/Glean/?lang=zh)，点 00:06 听听测试版为什么延期。再看[每日回响](https://bearea.github.io/Glean/?tour=echo&lang=zh)，从周日的计划追到周一的测试记录。
+
+[搜索和回听](https://bearea.github.io/Glean/?tour=recording&lang=zh) · [手机竖屏实录](https://bearea.github.io/Glean/?tour=echo&lang=zh&view=phone) · [中文指南](https://github.com/bearea/Glean/blob/main/README.zh-CN.md)
 
 <a href="https://bearea.github.io/Glean/"><img src="https://raw.githubusercontent.com/bearea/Glean/main/docs/assets/sample.png" width="560" alt="Glean finds the word offline at 00:06. Open the interactive sample to hear why the release moved."></a>
 
